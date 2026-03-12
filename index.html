@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beautiful Milo Pavilion</title>
+<script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+
+<a-scene>
+
+  <!-- SKY -->
+  <a-sky color="#cfe9ff"></a-sky>
+
+  <!-- SUN -->
+  <a-sphere position="10 12 -20" radius="2" color="#FFD54F" material="emissive:#FFD54F"></a-sphere>
+
+  <!-- MOON -->
+  <a-sphere position="-12 10 -25" radius="1.5" color="#eeeeee" material="emissive:#cccccc"></a-sphere>
+
+  <!-- BIRDS -->
+  <a-cone position="-8 10 -12" radius-bottom="0.1" radius-top="0" height="0.4" rotation="0 0 90" color="black" animation="property: position; to: 8 11 -12; dur: 15000; loop: true"></a-cone>
+  <a-cone position="-9 11 -13" radius-bottom="0.1" radius-top="0" height="0.4" rotation="0 0 90" color="black" animation="property: position; to: 9 12 -13; dur: 17000; loop: true"></a-cone>
+  <a-cone position="-7 9 -14" radius-bottom="0.1" radius-top="0" height="0.4" rotation="0 0 90" color="black" animation="property: position; to: 7 10 -14; dur: 16000; loop: true"></a-cone>
+
+  <!-- LIGHTING -->
+  <a-light type="ambient" intensity="0.7"></a-light>
+  <a-light type="directional" position="2 8 4" intensity="0.6"></a-light>
+
+  <!-- GRASS -->
+  <a-plane rotation="-90 0 0" width="80" height="80" color="#4caf50"></a-plane>
+
+  <!-- WALK PATH -->
+  <a-plane position="0 0.02 -2" rotation="-90 0 0" width="3" height="7" color="#e6b37a"></a-plane>
+
+  <!-- PATH STONES -->
+  <a-sphere position="-0.8 0.05 -2.5" radius="0.15" color="#888"></a-sphere>
+  <a-sphere position="0.7 0.05 -3" radius="0.15" color="#888"></a-sphere>
+  <a-sphere position="-0.6 0.05 -3.7" radius="0.15" color="#888"></a-sphere>
+  <a-sphere position="0.6 0.05 -4.3" radius="0.15" color="#888"></a-sphere>
+
+  <!-- STAGE FLOOR -->
+  <a-box position="0 0.4 -6" width="8" height="0.3" depth="4" color="#d7b98c"></a-box>
+
+  <!-- STAGE EDGE -->
+  <a-box position="0 0.55 -6" width="8.1" height="0.1" depth="4.1" color="#c89c6d"></a-box>
+
+  <!-- ROOF -->
+  <a-box position="0 3 -6" width="9" height="0.2" depth="5" rotation="0 0 -8" color="#e53935"></a-box>
+
+  <!-- SMALL ROOF DECORATIVE LIGHTS -->
+  <a-sphere position="-2 2.6 -6" radius="0.08" color="#ffd54f"></a-sphere>
+  <a-light type="point" position="-2 2.6 -6" intensity="0.2" distance="3" color="#ffd54f"></a-light>
+  <a-sphere position="0 2.6 -6" radius="0.08" color="#ffd54f"></a-sphere>
+  <a-light type="point" position="0 2.6 -6" intensity="0.2" distance="3" color="#ffd54f"></a-light>
+  <a-sphere position="2 2.6 -6" radius="0.08" color="#ffd54f"></a-sphere>
+  <a-light type="point" position="2 2.6 -6" intensity="0.2" distance="3" color="#ffd54f"></a-light>
+
+  <!-- PILLARS -->
+  <a-cylinder position="-3.5 1.5 -4.5" height="3" radius="0.18" color="#eeeeee"></a-cylinder>
+  <a-cylinder position="3.5 1.5 -4.5" height="3" radius="0.18" color="#eeeeee"></a-cylinder>
+  <a-cylinder position="-3.5 1.5 -7.5" height="3" radius="0.18" color="#eeeeee"></a-cylinder>
+  <a-cylinder position="3.5 1.5 -7.5" height="3" radius="0.18" color="#eeeeee"></a-cylinder>
+
+  <!-- BACK WALL -->
+  <a-box position="0 1.6 -8" width="8" height="3" depth="0.2" color="#fafafa"></a-box>
+
+  <!-- TABLE -->
+  <a-cylinder position="0 1 -6" radius="1.2" height="0.1" color="#8b5a2b"></a-cylinder>
+  <a-cylinder position="0 0.6 -6" radius="0.15" height="0.8" color="#5d4037"></a-cylinder>
+
+  <!-- DECORATIVE RING -->
+  <a-torus position="0 1.2 -6" radius="1" radius-tubular="0.03" color="gold" rotation="90 0 0" animation="property: rotation; to: 90 360 0; loop: true; dur: 12000"></a-torus>
+
+  <!-- CHAIRS -->
+  <a-box position="-2 0.7 -6" width="0.8" height="0.1" depth="0.8" color="#795548"></a-box>
+  <a-box position="-2 1.2 -6.3" width="0.8" height="1" depth="0.1" color="#795548"></a-box>
+  <a-box position="2 0.7 -6" width="0.8" height="0.1" depth="0.8" color="#795548"></a-box>
+  <a-box position="2 1.2 -5.7" width="0.8" height="1" depth="0.1" color="#795548"></a-box>
+
+  <!-- MILO & MILK TINS -->
+  <a-cylinder position="-0.4 1.2 -6" radius="0.15" height="0.45" color="#1b5e20" animation="property: rotation; to:0 360 0; loop:true; dur:8000"></a-cylinder>
+  <a-cylinder position="0.4 1.2 -6" radius="0.15" height="0.45" color="#ffffff"></a-cylinder>
+
+  <!-- CUPS -->
+  <a-cylinder position="-0.2 1.1 -5.7" radius="0.1" height="0.15" color="#ffffff"></a-cylinder>
+  <a-cylinder position="0.2 1.1 -5.7" radius="0.1" height="0.15" color="#ffffff"></a-cylinder>
+
+  <!-- SMALL PLANTS -->
+  <a-cylinder position="-4.5 0.3 -5" radius="0.1" height="0.4" color="#6d4c41"></a-cylinder>
+  <a-sphere position="-4.5 0.7 -5" radius="0.3" color="#2e7d32"></a-sphere>
+  <a-cylinder position="4.5 0.3 -5" radius="0.1" height="0.4" color="#6d4c41"></a-cylinder>
+  <a-sphere position="4.5 0.7 -5" radius="0.3" color="#2e7d32"></a-sphere>
+
+  <!-- TITLE -->
+  <a-text value="Milo Pavilion Cafe" position="0 4 -7" align="center" color="#333" width="10"></a-text>
+
+  <!-- CAMERA -->
+  <a-entity camera look-controls wasd-controls position="0 1.6 3">
+    <a-cursor></a-cursor>
+  </a-entity>
+
+ 
+
+  <!-- CAR 1 moving around compound -->
+<a-entity position="-10 0.2 -10">
+  <!-- Car Body -->
+  <a-box position="0 0.25 0" width="1.5" height="0.5" depth="3" color="#2196f3"></a-box>
+  <a-box position="0 0.6 0" width="1" height="0.4" depth="2" color="#1976d2"></a-box>
+  <a-box position="0 0.6 -0.3" width="0.9" height="0.3" depth="1" color="#90caf9" opacity="0.7"></a-box>
+  <!-- Wheels -->
+  <a-cylinder position="-0.65 0.05 -1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="0.65 0.05 -1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="-0.65 0.05 1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="0.65 0.05 1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <!-- Headlights -->
+  <a-sphere position="-0.5 0.35 1.6" radius="0.1" color="#fff"></a-sphere>
+  <a-sphere position="0.5 0.35 1.6" radius="0.1" color="#fff"></a-sphere>
+
+  <!-- Animation to loop around rectangle path -->
+  <a-animation attribute="position"
+    dur="30000"
+    repeat="indefinite"
+    direction="normal"
+    from="-10 0.2 -10"
+    to="-10 0.2 -10"
+    keyframes="
+      0%: -10 0.2 -10;
+      25%: 10 0.2 -10;
+      50%: 10 0.2 10;
+      75%: -10 0.2 10;
+      100%: -10 0.2 -10;">
+  </a-animation>
+</a-entity>
+
+<!-- CAR 2 moving around compound (opposite direction) -->
+<a-entity position="10 0.2 10">
+  <a-box position="0 0.25 0" width="1.5" height="0.5" depth="3" color="#ff5722"></a-box>
+  <a-box position="0 0.6 0" width="1" height="0.4" depth="2" color="#e64a19"></a-box>
+  <a-box position="0 0.6 -0.3" width="0.9" height="0.3" depth="1" color="#ffccbc" opacity="0.7"></a-box>
+  <!-- Wheels -->
+  <a-cylinder position="-0.65 0.05 -1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="0.65 0.05 -1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="-0.65 0.05 1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <a-cylinder position="0.65 0.05 1" radius="0.2" height="0.2" rotation="0 0 90" color="#000"></a-cylinder>
+  <!-- Headlights -->
+  <a-sphere position="-0.5 0.35 1.6" radius="0.1" color="#fff"></a-sphere>
+  <a-sphere position="0.5 0.35 1.6" radius="0.1" color="#fff"></a-sphere>
+
+  <a-animation attribute="position"
+    dur="30000"
+    repeat="indefinite"
+    direction="normal"
+    from="10 0.2 10"
+    to="10 0.2 10"
+    keyframes="
+      0%: 10 0.2 10;
+      25%: -10 0.2 10;
+      50%: -10 0.2 -10;
+      75%: 10 0.2 -10;
+      100%: 10 0.2 10;">
+  </a-animation>
+</a-entity>
+
+</a-scene>
+</body>
+</html>
